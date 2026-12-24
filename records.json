@@ -1,0 +1,1522 @@
+[
+  {
+    "id": "B1678-chr",
+    "date": "25.02.1678",
+    "name": "Maciej Szmyrdek",
+    "note": "Rodzice — Grzegorz i Zofia. Pierwszy wpis pod nagłówkiem „Annus 1678”, strona 216 przeglądarki. Data chrztu. Księga obejmuje łącznie Zarzecze i Tresną. Powiązanie z obecną rodziną pozostaje nieznane.",
+    "scan": "https://caak.upjp2.edu.pl/en/j/5fcf689620330951d9d9cfb7/s/215/f",
+    "place": "Zarzecze i Tresna",
+    "term": "Szmyrdek",
+    "event": "Chrzest"
+  },
+  {
+    "id": "S1736-4",
+    "date": "29.01.1736",
+    "name": "Melchior Smyrdek i Tekla Harężlak",
+    "note": "",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf6951d79a474d1df81fad/s/170/f",
+    "place": "Międzybrodzie",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1741-3",
+    "name": "Grzegorz Smyrdek i Jadwiga Mac",
+    "note": "Wariant nazwiska w indeksie — Szmyrka. Świadkowie Bartłomiej Fiak i Stanisław Adamus.",
+    "date": "22.10.1741",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf6951d79a474d1df81fad/s/159/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1742-4",
+    "name": "Marcin Smyrdek",
+    "note": "Baltazar i Gertruda",
+    "date": "07.11.1742",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf692a1ff0744d05d08df7/s/415/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1748-4",
+    "date": "10.11.1748",
+    "name": "Grzegorz Smyrdek i Barbara Adamus",
+    "note": "Pan młody z Zarzecza, panna młoda ze Starego Żywca.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf6951d79a474d1df81fad/s/198/f",
+    "place": "Zadziele i Stary Żywiec",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1749-33",
+    "date": "24.12.1749",
+    "name": "Agnieszka Smerdek",
+    "note": "Melchior i Tekla",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf692a1ff0744d05d08df7/s/462/f",
+    "place": "Międzybrodzie",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "D1751-122",
+    "date": "14.12.1751",
+    "name": "Regina Smerdek",
+    "note": "Grzegorz i Barbara · wiek wg indeksu 2 l.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/pl/156/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "D1752-9",
+    "date": "14.01.1752",
+    "name": "N.N. Smerdek",
+    "note": "Baltazar i Gertruda · wiek wg indeksu 6 l.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/pl/156/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1753-41",
+    "date": "21.12.1753",
+    "name": "Ewa Smyrdek",
+    "note": "Melchior i Tekla",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf692a1ff0744d05d08df7/s/478/f",
+    "place": "Międzybrodzie",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1754-1",
+    "name": "Fabian Wandzel i Kunegunda Smyrdek",
+    "note": "",
+    "date": "05.02.1754",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf6951d79a474d1df81fad/s/161/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1755-6",
+    "name": "Wawrzyniec Smyrdek",
+    "note": "Grzegorz i Regina",
+    "date": "01.08.1755",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf692a1ff0744d05d08df7/s/424/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "D1756-63",
+    "name": "Michał Smyrdek",
+    "note": "Baltazar?",
+    "date": "15.11.1756",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/lp/34/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "D1759-20",
+    "date": "16.02.1759",
+    "name": "Wawrzyniec Smerdek",
+    "note": "Grzegorz · wiek wg indeksu 4 l.6 m.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/pl/133/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1760-5",
+    "name": "Jan Smyrdek",
+    "note": "Grzegorz i Barbara",
+    "date": "13.06.1760",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf692a1ff0744d05d08df7/s/428/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "D1760-100",
+    "date": "17.09.1760",
+    "name": "Franciszek Smyrdek",
+    "note": "wiek wg indeksu 78 l.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/lp/47/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "D1767-18",
+    "date": "11.03.1767",
+    "name": "Grzegorz Smerdek",
+    "note": "wiek wg indeksu 70 l.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/lp/58/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "D1767-39",
+    "date": "02.05.1767",
+    "name": "Baltazar Smerdek",
+    "note": "wiek wg indeksu 80 l.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/lp/59/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1768-1",
+    "name": "Jan Mac i Barbara Smyrdek",
+    "note": "",
+    "date": "31.01.1768",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1768-4",
+    "date": "02.02.1768",
+    "name": "Marcin Smyrdek i Zofia Gołek",
+    "note": "",
+    "scan": "",
+    "place": "Tresna",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "D1773-207",
+    "date": "30.10.1773",
+    "name": "Antoni Smerdek",
+    "note": "Marcin · wiek wg indeksu 4 l.",
+    "scan": "https://caak.upjp2.edu.pl/j/5fec87cb964f1e5e706d8bf3/pl/89/f",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1776-3",
+    "name": "Mateusz Wandzel",
+    "note": "Marcin i Katarzyna Smyrdek · dom 10",
+    "date": "21.09.1776",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1776-6",
+    "name": "Regina Smyrdek",
+    "note": "Marcin i Anna Gołuch · dom 7",
+    "date": "20.11.1776",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1777-2",
+    "name": "Jan Smyrdek i Anna Stachura",
+    "note": "",
+    "date": "09.02.1777",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf694c38f5964d4763afd2/s/284/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1778-9",
+    "name": "Agnieszka Smyrdek",
+    "note": "Jan i Anna Stachura · dom 20",
+    "date": "29.12.1778",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1779-8",
+    "name": "Katarzyna Smyrdek",
+    "note": "Maciej i Zofia Golonka · dom 27",
+    "date": "20.08.1779",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1780-3",
+    "name": "Regina Smyrdek",
+    "note": "Jan i Anna Stachura · dom 20",
+    "date": "01.05.1780",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1781-13",
+    "name": "Agnieszka Wandzel",
+    "note": "Marcin i Katarzyna Smyrdek · dom 10",
+    "date": "28.12.1781",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1783-6",
+    "name": "Jakub Smyrdek",
+    "note": "Jan i Anna Stachura · dom 20",
+    "date": "29.03.1783",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1784-11",
+    "name": "Małgorzata Smyrdek",
+    "note": "Marcin i Zofia · dom 27",
+    "date": "28.11.1784",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1786-6",
+    "name": "Wawrzyn Smyrdek",
+    "note": "Jan i Anna Stachura · dom 28",
+    "date": "06.08.1786",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf6936f11a2d4d00368b52/s/372/f",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1795-2",
+    "name": "Bartłomiej Smyrdek i Agnieszka Rybarska",
+    "note": "",
+    "date": "11.02.1795",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1799-2",
+    "name": "Jakub Smyrdek i Agnieszka Rybarska",
+    "note": "",
+    "date": "03.02.1799",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1800-2",
+    "name": "Bartłomiej Habdas i Regina Smyrdek",
+    "note": "",
+    "date": "20.01.1800",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1800-8",
+    "date": "12.05.1800",
+    "name": "Jakub Stachura",
+    "note": "NN i Ewa Wolna · dom 3",
+    "scan": "https://caak.upjp2.edu.pl/j/5fcf6936f11a2d4d00368b52/s/396/f",
+    "term": "Stachura",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1805-6",
+    "name": "Anna Habdas",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "02.07.1805",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1806-5",
+    "name": "Jakub Smyrdek",
+    "note": "Jakub i Agnieszka Stachura · dom 27",
+    "date": "04.07.1806",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1806-6",
+    "name": "Michał Pietrzik",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "31.07.1806",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1808-9",
+    "name": "Regina Kula",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "08.07.1808",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1808-12",
+    "name": "Anna Smyrdek",
+    "note": "Jakub i Agnieszka Rybarska · dom 27",
+    "date": "01.08.1808",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1810-9",
+    "name": "Anna Habdas",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "03.07.1810",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1811-11",
+    "name": "Bartłomiej Smyrdek",
+    "note": "Jakub i Agnieszka Stachura · dom 22",
+    "date": "04.08.1811",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1812-3",
+    "name": "Jan Habdas i Jadwiga Smyrdek",
+    "note": "",
+    "date": "19.06.1812",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1813-2",
+    "name": "Paweł Habdas",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "24.01.1813",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1813-13",
+    "name": "Regina Habdas",
+    "note": "Jan i Jadwiga Smyrdek · dom 5",
+    "date": "20.09.1813",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1814-1",
+    "name": "Maciej Smyrdek",
+    "note": "Jakub i Agnieszka Rybarska · dom 2",
+    "date": "16.01.1814",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1816-9",
+    "name": "Mateusz Smyrdek",
+    "note": "Jakub i Agnieszka Rybarska · dom 22",
+    "date": "15.08.1816",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1817-8",
+    "name": "Katarzyna Habdas",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "23.11.1817",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1818-5",
+    "name": "Mateusz Smyrdek",
+    "note": "Wawrzyn i Marianna Wolna · dom 28",
+    "date": "17.08.1818",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1819-17",
+    "name": "Stanisław Smyrdek",
+    "note": "Jakub i Agnieszka Rybarska · dom 27",
+    "date": "03.05.1819",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1819-27",
+    "name": "Agnieszka Habdas",
+    "note": "Jan i Jadwiga Smyrdek · dom 5",
+    "date": "19.12.1819",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1820-2",
+    "date": "14.02.1820",
+    "name": "Jakub Stachura i Kunegunda Wandzel",
+    "note": "",
+    "scan": "",
+    "term": "Stachura",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1820-4",
+    "date": "06.09.1820",
+    "name": "Wojciech Wandzel i Agnieszka Kliś",
+    "note": "",
+    "scan": "",
+    "term": "Wandzel",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1823-5",
+    "name": "Józef Smyrdek",
+    "note": "Wawrzyn i Maria Wolna · dom 27",
+    "date": "08.03.1823",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1823-13",
+    "name": "Maria Habdas",
+    "note": "Bartłomiej i Regina Smyrdek · dom 5",
+    "date": "26.08.1823",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1824-3",
+    "name": "Walenty Smyrdek",
+    "note": "Jakub i Agnieszka Rybarska · dom 27",
+    "date": "04.02.1824",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1824-11",
+    "name": "Jakub Smyrdek",
+    "note": "Wawrzyn i Maria Wolna · dom 28",
+    "date": "23.04.1824",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1828-10",
+    "date": "01.08.1828",
+    "name": "Wawrzyniec Stachura",
+    "note": "Jakub i Kunegunda Wandzel · dom 3",
+    "scan": "",
+    "term": "Stachura",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1833-5",
+    "date": "03.11.1833",
+    "name": "Jakub Rybarski i Marianna Smyrdek",
+    "note": "",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1835-2",
+    "name": "Bartłomiej Smyrdek i Regina Gołuszka",
+    "note": "Rodzice pana młodego — Jakub, Agnieszka • Rodzice panny młodej — Wojciech, Regina Gołuch · dom 45 · oboje po 20 lat · nazwisko panny młodej w indeksie Gołuszka",
+    "date": "06.10.1835",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1837-23",
+    "date": "29.10.1837",
+    "name": "Marcin Smyrdek",
+    "note": "Bartłomiej i Regina Szatan · dom 45 · Inne nazwisko matki niż w późniejszych wpisach z tego domu.",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1838-5",
+    "date": "06.02.1838",
+    "name": "Jan Fijak i Katarzyna Habdas",
+    "note": "Rodzice pana młodego — Szymon, Teresa  • Rodzice panny młodej — Bartłomiej, Regina Smerdek",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1839-12",
+    "date": "11.10.1839",
+    "name": "Katarzyna Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 45",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1841-1",
+    "name": "Mateusz Smyrdek i Katarzyna Wandzel",
+    "note": "Rodzice pana młodego — Jakub, Agnieszka Rybarska",
+    "date": "19.01.1841",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1841-8",
+    "date": "15.07.1841",
+    "name": "Michał Madejczyk",
+    "note": "Wojciech i Anna Ciurla · dom 54",
+    "scan": "",
+    "term": "Madejczyk",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1841-15",
+    "date": "01.12.1841",
+    "name": "Maria Smyrdek",
+    "note": "Maciej i Katarzyna Wandzel · dom 19",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1842-1",
+    "date": "08.01.1842",
+    "name": "Maciej Smyrdek",
+    "note": "Bartłomej i Regina Gołuch · dom 45 · Dwa wpisy o imieniu Maciej w kolejnych latach. Wymagają porównania z księgą zgonów.",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1843-3",
+    "date": "12.02.1843",
+    "name": "Maciej Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 45 · Dwa wpisy o imieniu Maciej w kolejnych latach. Wymagają porównania z księgą zgonów.",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1843-6",
+    "name": "Jakub Smyrdek i Józefa Mentelska",
+    "note": "Rodzice pana młodego — Wawrzyniec, Marianna Wolny • Rodzice panny młodej — Jan, Jadwiga Wanńdlonka",
+    "date": "26.11.1843",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1844-8",
+    "name": "Regina Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 45",
+    "date": "16.02.1844",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1844-23",
+    "date": "10.12.1844",
+    "name": "Jan Smyrdek",
+    "note": "Jakub i Józefa Mentelska · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1846-10",
+    "name": "Michał Smyrdek",
+    "note": "Bartlomiej i Regina Gołuch · dom 45",
+    "date": "06.08.1846",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1846-13",
+    "date": "13.10.1846",
+    "name": "Szymon Smyrdek",
+    "note": "Jakub i Józefa Mentelska · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1848-8",
+    "name": "Stanisław Smyrdek i Katarzyna Harężlak",
+    "note": "Rodzice pana młodego — Jakub, Agnieszka Rybarska • Rodzice panny młodej — Maciej, Ewa Nieuważna",
+    "date": "05.03.1848",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1849-5",
+    "date": "14.02.1849",
+    "name": "Maciej Smyrdek",
+    "note": "Jakub i Józefa Mentelska · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1849-9",
+    "date": "22.05.1849",
+    "name": "Anna Smyrdek",
+    "note": "Bartłomej i Regina Gołuch · dom 45",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1851-5",
+    "date": "24.02.1851",
+    "name": "Wawrzyniec Stachura i Marianna Wandzel",
+    "note": "Rodzice pana młodego — Jakub, Kunegunda Wandzel • Rodzice panny młodej — Wojciech, Agnieszka Kliszowa",
+    "scan": "",
+    "term": "Stachura",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1851-16",
+    "date": "05.10.1851",
+    "name": "Szymon Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 54",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1852-3",
+    "name": "Jan Smyrdek i Zofia Bożek",
+    "note": "Rodzice pana młodego — Jakub, Regina Rybarska • Rodzice panny młodej — Michał, Regina Fiak",
+    "date": "24.10.1852",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1853-10",
+    "name": "Antoni Smyrdek",
+    "note": "Jakub i Józefa Mentelska · dom 55",
+    "date": "07.06.1853",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1853-19",
+    "date": "20.10.1853",
+    "name": "Marcin Smyrdek",
+    "note": "Jan i Zofia Bożek · dom 54",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1854-5",
+    "date": "23.04.1854",
+    "name": "Wojciech Gryga",
+    "note": "Andrzej i Katarzyna Kołodziej · dom 39",
+    "scan": "",
+    "term": "Gryga",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1854-15",
+    "date": "17.10.1854",
+    "name": "Mikołaj Stachura",
+    "note": "Wawrzyniec i Marianna Wandzel · dom 5",
+    "scan": "",
+    "term": "Stachura",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1855-1",
+    "name": "Maria Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 44",
+    "date": "12.02.1855",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1855-2",
+    "date": "26.02.1855",
+    "name": "Regina Smyrdek",
+    "note": "Jakub i Józefa Mentelska · dom 43",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1855-12",
+    "date": "29.08.1855",
+    "name": "Michał Smyrdek",
+    "note": "Jan i Zofia Bożek · dom 54 · Inny Michał niż w akcie 10/1846.",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1858-1",
+    "name": "Józef Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 54",
+    "date": "18.02.1858",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1858-3",
+    "name": "Marianna Smyrdek",
+    "note": "Jan i Zofia Bożek · dom 54",
+    "date": "12.03.1858",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1860-4",
+    "date": "30.04.1860",
+    "name": "Melchior Łatanik i Regina Smyrdek",
+    "note": "Rodzice pana młodego — Andrzej, Weronika Kubaszko • Rodzice panny młodej — Wawrzyniec, Marianna Wolna",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1860-5",
+    "date": "28.05.1860",
+    "name": "Mateusz Smyrdek i Katarzyna Cendrzak",
+    "note": "Rodzice pana młodego — Jakub, Agnieszka Rybarska • Rodzice panny młodej — Jakub, Anna Kliś",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1860-7",
+    "name": "Anna Smyrdek",
+    "note": "Bartłomiej i Regina Gołuch · dom 54",
+    "date": "25.06.1860",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1860-10",
+    "name": "Katarzyna Smyrdek",
+    "note": "Jan i Zofia Bożek · dom 54",
+    "date": "20.09.1860",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1860-9",
+    "name": "Marcin Smyrdek",
+    "note": "Jan i Zofia Bożek · dom 54",
+    "date": "20.09.1860",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1860-14",
+    "date": "21.11.1860",
+    "name": "Tomasz Smyrdek",
+    "note": "Mateusz i Katarzyna Cędrzak · dom 22",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1861-2",
+    "name": "Agnieszka Łatanik",
+    "note": "Melchior i Regina Smyrdek · dom 55",
+    "date": "11.01.1861",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1862-5",
+    "name": "Anna Smyrdek",
+    "note": "Jan i Zofia Bożek · dom 54",
+    "date": "26.04.1862",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1862-6",
+    "date": "25.11.1862",
+    "name": "Marcin Koźbiał i Katarzyna Harężlak",
+    "note": "Rodzice pana młodego — Marcin, Zofia Barteczko • Rodzice panny młodej — Andrzej, Anna",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1862-13",
+    "name": "Marianna Łatanik",
+    "note": "Melchior i Regina Smyrdek · dom 55",
+    "date": "26.12.1862",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1864-11",
+    "date": "25.06.1864",
+    "name": "Anna Smyrdek",
+    "note": "Mateusz i Katarzyna Cędrzak · dom 22",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "B1865-2",
+    "date": "03.02.1865",
+    "name": "Józef Łatanik",
+    "note": "Melchior i Regina Smyrdek · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1865-1",
+    "name": "Michał Madejczyk i Regina Smyrdek",
+    "note": "Rodzice pana młodego — Wojciech, Anna Ciurla • Rodzice panny młodej — Bartłomiej, Regina Gołuch",
+    "date": "06.02.1865",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1866-14",
+    "date": "08.09.1866",
+    "name": "Michał Łatanik",
+    "note": "Melchior i Regina Smyrdek · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1867-3",
+    "date": "26.02.1867",
+    "name": "Jakub Wolny i Zofia Masna",
+    "note": "Rodzice pana młodego — Kacper, Jadwiga  • Rodzice panny młodej — Ignacy, Anna Pezdek",
+    "scan": "",
+    "term": "Masny",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1869-2",
+    "date": "20.02.1869",
+    "name": "Maciej Łatanik",
+    "note": "Melchior i Regina Smyrdek · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1870-4",
+    "name": "Michał Smyrdek i Katarzyna Michalska",
+    "note": "Rodzice pana młodego — Bartłomiej, Regina Gołuch • Rodzice panny młodej — Jan, Regina Fijak",
+    "date": "21.02.1870",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1871-2",
+    "name": "Agnieszka Smyrdek",
+    "note": "Michał i Regina Wandzel · dom 54",
+    "date": "14.01.1871",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1872-5",
+    "name": "Mateusz Kubiesa i Zofia Bożek",
+    "note": "Rodzice pana młodego — Szymon, Agnieszka • Rodzice panny młodej — Michał, Regina Fijak",
+    "date": "24.06.1872",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1873-6",
+    "name": "Anna Madejczyk",
+    "note": "Michał i Regina Smyrdek · dom 3",
+    "date": "20.04.1873",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1873-15",
+    "name": "Anna Smyrdek",
+    "note": "Michał i Regina Wandzel · dom 54",
+    "date": "17.06.1873",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1875-5",
+    "name": "Antoni Smyrdek i Regina Fijak",
+    "note": "Rodzice pana młodego — Jakub, Józefa Miętchki? • Rodzice panny młodej — Jakub, Katarzyna Wolny",
+    "date": "25.02.1875",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1876-1",
+    "date": "02.03.1876",
+    "name": "Józef Madejczyk",
+    "note": "Michał i Regina Smyrdek · dom 3",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1876-5",
+    "date": "10.07.1876",
+    "name": "Mikołaj Stachura i Zofia Masna",
+    "note": "Rodzice pana młodego — Wawrzyniec, Maria Wandzel",
+    "scan": "",
+    "term": "Stachura",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1876-13",
+    "date": "03.08.1876",
+    "name": "Marianna Smyrdek",
+    "note": "Antoni i Regina Fijak · dom 55",
+    "scan": "",
+    "place": "Zarzecze",
+    "term": "Smyrdek"
+  },
+  {
+    "id": "S1878-6",
+    "name": "Michał Wandzel i Regina Fijak",
+    "note": "Rodzice pana młodego — Jan, Maria Micherda",
+    "date": "12.02.1878",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1878-5",
+    "name": "Wojciech Gryga i Maria Smyrdek",
+    "note": "Rodzice pana młodego — Andrzej, Katarzyna Kołodziejczyk • Rodzice panny młodej — Bartłomiej, Regina Gołuch",
+    "date": "12.02.1878",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1878-9",
+    "date": "09.05.1878",
+    "name": "Aniela Stachura",
+    "note": "Mikołaj i Zofia Masny · dom 14",
+    "scan": "",
+    "term": "Stachura",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1879-3",
+    "name": "Józef Gryga",
+    "note": "Wojciech i Marianna Smyrdek · dom 39",
+    "date": "30.01.1879",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1879-12",
+    "name": "Wawrzyniec Smyrdek",
+    "note": "Michał i Regina Wandzel · dom 54",
+    "date": "07.06.1879",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1882-20",
+    "name": "Anna Gryga",
+    "note": "Wojciech i Maria Smyrdek · dom 52",
+    "date": "23.07.1882",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1882-18",
+    "name": "Franciszek Graboń",
+    "date": "11.09.1882",
+    "place": "Tresna",
+    "note": "Wawrzyniec i Maria Jakubiec",
+    "term": "Graboń",
+    "rid": 9298
+  },
+  {
+    "id": "B1884-14",
+    "date": "28.07.1884",
+    "name": "Julia Fijak",
+    "note": "Michał i Maria Pasierbek · dom 30",
+    "scan": "",
+    "term": "Fijak",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1885-21",
+    "date": "27.10.1885",
+    "name": "Karol Fijak",
+    "note": "Józef i Anna Jakubiec · dom 58",
+    "scan": "",
+    "term": "Fijak",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1888-8",
+    "date": "22.03.1888",
+    "name": "Aniela Smyrdek",
+    "note": "Michał i Regina Wandzel · dom 54",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1889-14",
+    "name": "Rudolf Wolny",
+    "note": "Wawrzyniec i Anna Smyrdek · dom 10",
+    "date": "24.09.1889",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1890-10",
+    "name": "Marianna Wolny",
+    "note": "Michał i Anna Smyrdek · dom 41",
+    "date": "28.05.1890",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1891-14",
+    "name": "Marianna Smyrdek",
+    "note": "Michał i Regina Wandzel · dom 54",
+    "date": "10.05.1891",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1892-3",
+    "name": "Józef Wolny",
+    "note": "Wawrzyniec i Anna Smyrdek · dom 10",
+    "date": "22.02.1892",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1892-11",
+    "name": "Julia Wolny",
+    "note": "Michał i Anna Smyrdek · dom 41",
+    "date": "02.07.1892",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1894-5",
+    "date": "03.07.1894",
+    "name": "Tomasz Mikociak i Agnieszka Smyrdek",
+    "note": "Rodzice panny młodej — Michał, Regina Wandzel",
+    "scan": "",
+    "term": "Mikociak",
+    "rid": 10298,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1895-21",
+    "date": "31.08.1895",
+    "name": "Maria Mikociak",
+    "note": "Tomasz i Agnieszka Smyrdek · dom 9",
+    "scan": "",
+    "term": "Mikociak",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1896-5",
+    "name": "Ludwina Gryga",
+    "date": "04.04.1896",
+    "place": "Zarzecze",
+    "note": "Wojciech i Maria Smyrdek",
+    "term": "Gryga",
+    "rid": 9298
+  },
+  {
+    "id": "B1897-7",
+    "name": "Anna Mikociak",
+    "note": "Tomasz i Agnieszka Smyrdek · dom 9",
+    "date": "24.03.1897",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1898-10",
+    "name": "Ludwina Wolny",
+    "note": "Wawrzyniec i Anna Smyrdek · dom 10",
+    "date": "18.06.1898",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1898-13",
+    "name": "Wawrzyniec Wolny",
+    "note": "Michał i Anna Smyrdek · dom 41",
+    "date": "16.07.1898",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1899-19",
+    "name": "Franciszka Mikociak",
+    "note": "Tomasz i Agnieszka Smyrdek · dom 9",
+    "date": "21.08.1899",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1899-4",
+    "name": "Wojciech Piątek i Anna Madejczyk",
+    "note": "Rodzice pana młodego — Mikołaj, Maria Cendrzak • Rodzice panny młodej — Michał, Regina Smyrdek",
+    "date": "18.09.1899",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1901-4",
+    "name": "Wawrzyniec Smyrdek i Aniela Stachura",
+    "note": "Rodzice pana młodego — Michał, Regina Wandzel • Rodzice panny młodej — Mikołaj, Zofia Masny · Archiwum Państwowe podaje Machura, Geneteka Stachura.",
+    "date": "05.02.1901",
+    "scan": "",
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1901-26",
+    "name": "Marianna Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "22.12.1901",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1903-7",
+    "name": "Zofia Wolny",
+    "note": "Michał i Anna Smyrdek · dom 41",
+    "date": "28.04.1903",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1903-17",
+    "name": "Michał Wolny",
+    "date": "24.08.1903",
+    "place": "Zarzecze",
+    "note": "Wawrzyniec i Marianna Adamczyk",
+    "term": "Wolny",
+    "rid": 9298
+  },
+  {
+    "id": "B1903-18",
+    "name": "Michał Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "28.08.1903",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1903-27",
+    "date": "11.12.1903",
+    "name": "Aniela Duda",
+    "note": "Paweł i Karolina Majerz · dom 26",
+    "scan": "",
+    "term": "Duda",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1904-7",
+    "name": "Michał Wolny",
+    "note": "Wawrzyniec i Anna Smyrdek · dom 10",
+    "date": "04.07.1904",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1907-1",
+    "name": "Franciszek Graboń i Agnieszka Smyrdek",
+    "note": "Rodzice pana młodego — Wawrzyniec, Marianna Jakubiak • Rodzice panny młodej — Michał, Regina Wandzel",
+    "date": "22.01.1907",
+    "scan": "",
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1907-4",
+    "name": "Michał Micherda i Anna Smyrdek",
+    "note": "Rodzice pana młodego — Walenty, Anna Habdas • Rodzice panny młodej — Bartłomiej, Paulina? Gołuch",
+    "date": "25.06.1907",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1908-2",
+    "name": "Helena Graboń",
+    "note": "Franciszek i Agnieszka Smyrdek · dom 9",
+    "date": "18.01.1908",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1909-11",
+    "name": "Zofia Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "26.04.1909",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1910-1",
+    "name": "Józef Graboń",
+    "note": "Franciszek i Agnieszka Smyrdek · dom 9",
+    "date": "06.01.1910",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1911-4",
+    "name": "Anna Wolny",
+    "note": "Michał i Anna Smyrdek · dom 41",
+    "date": "27.01.1911",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1911-1",
+    "name": "Tomasz Gryga i Maria Wolna",
+    "note": "Rodzice pana młodego — Jan, Anna Lejawka • Rodzice panny młodej — Michał, Anna Smyrdek",
+    "date": "07.02.1911",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1911-3",
+    "date": "21.02.1911",
+    "name": "Józef Urbański i Marianna Kublin",
+    "note": "Rodzice pana młodego — Michał, Marianna Rus • Rodzice panny młodej — Paweł, Anna Hankus",
+    "scan": "",
+    "term": "Urbański",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1911-8",
+    "name": "Feliks Zondek",
+    "date": "10.04.1911",
+    "place": "Zarzecze",
+    "note": "Józef i Helena Duda",
+    "term": "Zondek",
+    "rid": 9298
+  },
+  {
+    "id": "B1911-16",
+    "name": "Jan Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "10.06.1911",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1912-10",
+    "name": "Antoni Graboń",
+    "note": "Franciszek i Agnieszka Smyrdek · dom 9",
+    "date": "10.06.1912",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1912-20",
+    "name": "Szczepan Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "04.09.1912",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1912-9",
+    "name": "Karol Fijak i Aniela Smyrdek",
+    "note": "Rodzice pana młodego — Józef, Anna Jakubiec • Rodzice panny młodej — Michał, Regina Wandzel",
+    "date": "23.09.1912",
+    "scan": "",
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1913-21",
+    "name": "Helena Fijak",
+    "note": "Karol i Aniela Smyrdek · dom 47",
+    "date": "07.06.1913",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1914-11",
+    "name": "Stanisław Graboń",
+    "note": "Franciszek i Agnieszka Smyrdek · dom 9",
+    "date": "16.04.1914",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1914-25",
+    "name": "Joanna Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "19.07.1914",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1914-5",
+    "date": "17.08.1914",
+    "name": "Józef Urbański i Julia Fijak",
+    "note": "Rodzice pana młodego — Michał, Marianna Kuś • Rodzice panny młodej — Michał, Marianna Pasierb",
+    "scan": "",
+    "term": "Urbański",
+    "rid": 10298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1918-1",
+    "name": "Franciszek Wieczorek i Aniela Smyrdek",
+    "note": "Rodzice pana młodego — Tomasz, Anna Mucharska • Rodzice panny młodej — Michał, Regina Wandzel",
+    "date": "02.09.1918",
+    "scan": "",
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1919-2",
+    "name": "Jan Płonka i Franciszka Wolna",
+    "note": "Rodzice pana młodego — Tomasz, Anna Wolny • Rodzice panny młodej — Michał, Anna Smyrdek",
+    "date": "10.02.1919",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1919-8",
+    "date": "24.02.1919",
+    "name": "Maria Urbański",
+    "note": "Józef i Maria Fijak · dom 51",
+    "scan": "",
+    "term": "Urbańska",
+    "rid": 9298,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1919-8",
+    "name": "Michał Bożek i Ludwina Wolna",
+    "note": "Rodzice pana młodego — Józef, Anna Kulec • Rodzice panny młodej — Wawrzyniec, Anna Smyrdek",
+    "date": "30.09.1919",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1922-4",
+    "name": "Wincenty Płonka i Ludwina Gryga",
+    "note": "Rodzice pana młodego — Tomasz, Anna Wolny • Rodzice panny młodej — Wojciech, Maria Smyrdek",
+    "date": "14.02.1922",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "B1922-30",
+    "name": "Stanisław Smyrdek",
+    "note": "Wawrzyniec i Aniela Stachura · dom 54",
+    "date": "04.12.1922",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1924-2",
+    "name": "Józef Jakubiec i Ewa Wolna",
+    "note": "Rodzice pana młodego — Jan, Katarzyna Pasierbek • Rodzice panny młodej — Michał, Anna Smyrdek",
+    "date": "05.02.1924",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1924-1",
+    "name": "Wawrzyniec Wolny i Maria Płonka",
+    "note": "Rodzice pana młodego — Michał, Anna Smyrdek • Rodzice panny młodej — Antoni, Anna Jakubiec",
+    "date": "05.02.1924",
+    "scan": "",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1925-7",
+    "date": "22.11.1925",
+    "name": "Jan Piecha i Maria Mikociak",
+    "note": "Rodzice pana młodego — Elżbieta Piecha • Rodzice panny młodej — Tomasz, Agnieszka Smyrdek",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1929-13",
+    "date": "03.09.1929",
+    "name": "Michał Sypta i Maria Smyrdek",
+    "note": "Rodzice pana młodego — Andrzej, Regina Prochota • Rodzice panny młodej — Wawrzyniec, Aniela Stachura",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1929-16",
+    "date": "27.10.1929",
+    "name": "Michał Smyrdek i Anna Wolna",
+    "note": "Rodzice pana młodego — Wawrzyniec, Aniela Stachura • Rodzice panny młodej — Michał, Anna Smyrdek",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1930-3",
+    "date": "11.02.1930",
+    "name": "Józef Graboń i Aniela Duda",
+    "note": "Rodzice pana młodego — Franciszek, Agnieszka Smyrdek • Rodzice panny młodej — Paweł, Karolina Majer",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1930-10",
+    "date": "30.09.1930",
+    "name": "Franciszek Łatanik i Helena Graboń",
+    "note": "Rodzice pana młodego — Paweł, Maria Wawak • Rodzice panny młodej — Franciszek, Agnieszka Smyrdek",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1935-6",
+    "date": "23.10.1935",
+    "name": "Michał Wolny i Zofia Smyrdek",
+    "note": "Rodzice pana młodego — Wawrzyniec, Maria Adamczyk • Rodzice panny młodej — Wawrzyniec, Aniela Stachura",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1936-6",
+    "date": "04.08.1936",
+    "name": "Feliks Zondek i Anna Wolna (wdowa po Michale Smyrdku)",
+    "note": "Rodzice pana młodego — Józef, Helena Duda • Rodzice panny młodej — Michał, Anna Smyrdek",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1937-2",
+    "date": "24.01.1937",
+    "name": "Szczepan Smyrdek i Maria Urbańska",
+    "note": "Rodzice pana młodego — Wawrzyniec, Anna Stachura • Rodzice panny młodej — Józef, Julia Fijak · Geneteka podaje Szczepana, indeks Archiwum Państwowego Stefana (s. 105).",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  },
+  {
+    "id": "S1939-3",
+    "date": "13.08.1939",
+    "name": "Wiktor Kubień i Joanna Smyrdek",
+    "note": "Rodzice pana młodego — Antoni, Anna Szczygieł • Rodzice panny młodej — Wawrzyniec, Aniela Stachura · W indeksie Archiwum Państwowego Janina (s. 108).",
+    "scan": "",
+    "term": "Smyrdek",
+    "rid": 17306,
+    "book": "https://www.szukajwarchiwach.gov.pl/en/jednostka/-/jednostka/44260511",
+    "place": "Zarzecze"
+  }
+]

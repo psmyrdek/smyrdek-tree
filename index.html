@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="pl"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rodzina Smyrdek · Zarzecze i Żywiec</title>
+<link rel="stylesheet" href="style.css">
+<header><div class="brand"><svg width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M24 40V12m-9 30q9-2 9-9 0 7 9 9M24 33 11 22m13 11 13-11M24 22l-7-7m7 7 7-7M15 31C2 30 3 18 10 16q-1-8 9-8 5-9 11 0 10 0 9 9c8 2 6 14-6 14"/><path d="M10 19q7-1 6 6-7 0-6-6m28 0q-7-1-6 6 7 0 6-6M24 15q-6-5 0-9 6 4 0 9" fill="currentColor"/></svg><div>Rodzina Smyrdek<small>Zarzecze &nbsp;·&nbsp; Żywiec</small></div></div>
+<nav><button id="tree" class="active">Całe drzewo</button><button id="archive">Metryki <b></b></button></nav>
+<button id="save" title="Pobierz kopię drzewa w pliku JSON" aria-label="Pobierz kopię drzewa"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg><span>Eksportuj</span></button></header>
+<main><canvas></canvas><section id="map"><div id="world"></div></section>
+<div id="bar"><select id="people" aria-label="Znajdź osobę"></select><button id="home">Bliscy</button><span id="status"></span></div>
+<div id="zoom"><button id="minus" aria-label="Pomniejsz">−</button><button id="fit" title="Wyśrodkuj drzewo"></button><button id="plus" aria-label="Powiększ">+</button></div>
+<div id="caption"><span>─○─ Para</span><span>↳ Dzieci</span><span>┄ ? Do potwierdzenia</span></div></main>
+<article hidden><button id="closeRecords">× Zamknij</button><div class="wrap"><small>Parafia Narodzenia NMP w Żywcu</small><h1>Metryki rodzinne</h1>
+<p>Wpisy z Geneteki i ksiąg parafialnych od 1678 r. Wyszukiwanie nazwiska Smyrdek obejmuje też formy Szmyrdek i Smerdek. Najstarsze wpisy nie mają jeszcze potwierdzonego związku z rodziną.</p>
+<button id="oldest" class="primary">Chrzest z 1678 r.</button> <button id="allRecords">Wszystkie wpisy</button><div class="filters" style="margin-top:14px"><input type="search" placeholder="Szukaj nazwiska, miejsca, roku…" aria-label="Szukaj w metrykach"><select id="kind" aria-label="Typ aktu"><option value="">Wszystkie akty</option><option value="B">Urodzenia i chrzty</option><option value="S">Śluby</option><option value="D">Zgony</option></select></div><div id="list"></div></div></article>
+<dialog></dialog><script src="land.js"></script><script type="module" src="app.js"></script></html>
